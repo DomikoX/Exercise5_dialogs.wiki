@@ -1,0 +1,1 @@
+I create simple application which contains simple list of strings. You can add new item to this list by tapping on Fab and write name of new item into opened dialog. You can also delete item from list by longpressing on item and then select "Delete" from opened popup menu.
